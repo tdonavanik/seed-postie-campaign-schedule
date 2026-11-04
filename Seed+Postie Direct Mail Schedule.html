@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seed × Postie | Direct Mail Schedule — November 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+
+  :root {
+    --navy:       #163D5D;
+    --teal:       #00C5C1;
+    --ice-blue:   #EAF8FF;
+    --light-blue: #CADCFC;
+    --steel:      #5A7A8A;
+    --amber:      #F0B840;
+    --white:      #FFFFFF;
+    --dark-text:  #1E4768;
+    --card-shadow: 0 2px 12px rgba(22,61,93,0.10);
+    --card-shadow-hover: 0 8px 28px rgba(22,61,93,0.18);
+    --phase-prep: #00C5C1;
+    --phase-prod: #163D5D;
+    --phase-delivery: #F0B840;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Lato', Arial, sans-serif;
+    background: var(--ice-blue);
+    color: var(--dark-text);
+    min-height: 100vh;
+  }
+
+  /* ── Header ── */
+  .site-header {
+    background: var(--navy);
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  }
+  .site-header h1 {
+    color: var(--white);
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  .site-header h1 span { color: var(--teal); }
+  .header-badge {
+    background: var(--teal);
+    color: var(--white);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  /* ── Main container ── */
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 40px 32px 60px;
+  }
+
+  /* ── Page intro ── */
+  .page-intro {
+    background: var(--white);
+    border-radius: 18px;
+    box-shadow: var(--card-shadow);
+    padding: 28px 40px;
+    margin-bottom: 40px;
+    border-top: 5px solid var(--teal);
+  }
+  .page-intro h2 {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .page-intro p {
+    font-size: 0.92rem;
+    color: var(--steel);
+    line-height: 1.6;
+  }
+
+  /* ── Milestone summary banner (bottom) ── */
+  .milestone-banner {
+    background: var(--navy);
+    border-radius: 16px;
+    box-shadow: var(--card-shadow-hover);
+    padding: 28px 36px;
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .milestone-banner-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--teal);
+    text-transform: uppercase;
+    letter-spacing: 0.10em;
+    margin-bottom: 4px;
+  }
+  .milestone-banner-title {
+    font-size: 1.0rem;
+    font-weight: 900;
+    color: var(--white);
+    white-space: nowrap;
+  }
+  .milestone-stats {
+    display: flex;
+    gap: 32px;
+    flex-wrap: nowrap;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .intro-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .intro-stat-value {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--teal);
+    line-height: 1.1;
+  }
+  .intro-stat-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: rgba(255,255,255,0.55);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 3px;
+    white-space: nowrap;
+  }
+  .intro-divider {
+    width: 1px;
+    height: 48px;
+    background: rgba(255,255,255,0.18);
+    align-self: center;
+  }
+
+  /* ── Legend ── */
+  .legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.80rem;
+    font-weight: 700;
+    color: var(--dark-text);
+  }
+  .legend-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ── Two-column layout ── */
+  .main-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: start;
+  }
+
+  /* ── Section headers ── */
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--teal);
+    text-transform: uppercase;
+    letter-spacing: 0.10em;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--light-blue);
+  }
+
+  /* ── Timeline ── */
+  .timeline-card {
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: var(--card-shadow);
+    padding: 28px 30px;
+    border-top: 4px solid var(--teal);
+  }
+  .timeline-card h3 {
+    font-size: 1.10rem;
+    font-weight: 900;
+    color: var(--navy);
+    margin-bottom: 24px;
+  }
+
+  .phase-block {
+    margin-bottom: 28px;
+  }
+  .phase-block:last-child { margin-bottom: 0; }
+
+  .phase-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .phase-badge {
+    font-size: 0.70rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 3px 10px;
+    border-radius: 20px;
+    color: var(--white);
+  }
+  .phase-badge.prep   { background: var(--teal); }
+  .phase-badge.prod   { background: var(--navy); }
+  .phase-badge.delivery { background: var(--amber); color: var(--navy); }
+
+  .timeline-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--ice-blue);
+    position: relative;
+  }
+  .timeline-item:last-child { border-bottom: none; }
+
+  .tl-date {
+    min-width: 68px;
+    font-size: 0.74rem;
+    font-weight: 900;
+    color: var(--navy);
+    padding-top: 1px;
+    white-space: nowrap;
+  }
+  .tl-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+  .tl-dot.prep     { background: var(--teal); }
+  .tl-dot.prod     { background: var(--navy); }
+  .tl-dot.delivery { background: var(--amber); }
+
+  .tl-content { flex: 1; }
+  .tl-title {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--dark-text);
+    line-height: 1.4;
+    margin-bottom: 2px;
+  }
+  .tl-note {
+    font-size: 0.74rem;
+    color: var(--steel);
+    font-style: italic;
+    line-height: 1.45;
+    margin-top: 3px;
+  }
+  .tl-note.warning {
+    color: #c0632a;
+    font-style: normal;
+    font-weight: 700;
+    background: #fff4e6;
+    padding: 3px 8px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 4px;
+  }
+  .tl-range {
+    font-size: 0.74rem;
+    color: var(--steel);
+    margin-top: 1px;
+  }
+
+  /* ── Calendar ── */
+  .calendar-card {
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: var(--card-shadow);
+    padding: 28px 30px;
+    border-top: 4px solid var(--navy);
+  }
+  .calendar-card h3 {
+    font-size: 1.10rem;
+    font-weight: 900;
+    color: var(--navy);
+    margin-bottom: 20px;
+  }
+
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+  }
+  .cal-dow {
+    text-align: center;
+    font-size: 0.65rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--steel);
+    padding: 6px 0;
+  }
+  .cal-day {
+    aspect-ratio: 1;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--dark-text);
+    background: var(--ice-blue);
+    position: relative;
+    min-height: 52px;
+    cursor: default;
+    transition: transform 0.15s;
+  }
+  .cal-day:hover { transform: scale(1.06); z-index: 2; }
+  .cal-day.empty { background: transparent; }
+  .cal-day.today {
+    ring: 2px solid var(--teal);
+    outline: 2px solid var(--teal);
+  }
+  .cal-day.phase-prep {
+    background: rgba(0,197,193,0.15);
+    color: var(--navy);
+  }
+  .cal-day.phase-prep.key-date {
+    background: var(--teal);
+    color: var(--white);
+  }
+  .cal-day.phase-prod {
+    background: rgba(22,61,93,0.12);
+    color: var(--navy);
+  }
+  .cal-day.phase-prod.key-date {
+    background: var(--navy);
+    color: var(--white);
+  }
+  .cal-day.phase-delivery {
+    background: rgba(240,184,64,0.18);
+    color: var(--navy);
+  }
+  .cal-day.phase-delivery.key-date {
+    background: var(--amber);
+    color: var(--navy);
+  }
+  .cal-day.phase-milestone {
+    background: var(--navy);
+    color: var(--white);
+  }
+  .cal-day-num {
+    font-size: 0.88rem;
+    font-weight: 900;
+    line-height: 1;
+  }
+  .cal-day-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+    margin-top: 3px;
+    opacity: 0.6;
+  }
+
+  /* ── Tooltip on calendar hover ── */
+  .cal-day[data-tip] { position: relative; }
+  .cal-day[data-tip]:hover::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--navy);
+    color: var(--white);
+    font-size: 0.70rem;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 7px;
+    white-space: nowrap;
+    max-width: 220px;
+    white-space: normal;
+    text-align: center;
+    z-index: 10;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    pointer-events: none;
+    line-height: 1.45;
+  }
+  .cal-day[data-tip]:hover::before {
+    content: '';
+    position: absolute;
+    bottom: calc(100% + 1px);
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: var(--navy);
+    z-index: 10;
+    pointer-events: none;
+  }
+
+  /* ── Blacked-out days (Sundays, holidays) ── */
+  .cal-day.blocked {
+    background: #2a2a2a;
+    color: rgba(255,255,255,0.35);
+  }
+  .cal-day.blocked .cal-day-num { color: rgba(255,255,255,0.35); }
+  .cal-day.blocked:hover { transform: none; }
+
+  /* ── Calendar key ── */
+  .cal-key {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .cal-key-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.72rem;
+    color: var(--steel);
+    font-weight: 600;
+  }
+  .cal-key-swatch {
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+  }
+
+  /* ── Footer ── */
+  footer {
+    background: var(--navy);
+    text-align: center;
+    padding: 22px 0;
+    color: rgba(255,255,255,0.45);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+  }
+  footer a {
+    color: var(--teal);
+    text-decoration: none;
+  }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 900px) {
+    .main-layout { grid-template-columns: 1fr; }
+    .container { padding: 24px 16px 40px; }
+    .site-header { padding: 0 20px; }
+    .site-header h1 { font-size: 1rem; }
+    .page-intro { padding: 24px 22px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── Site Header ─────────────────────────────────────────────────────── -->
+<header class="site-header">
+  <h1>Seed <span>×</span> Postie &nbsp;|&nbsp; Direct Mail Schedule</h1>
+  <span class="header-badge">November 2026</span>
+</header>
+
+<!-- ── Main Content ───────────────────────────────────────────────────── -->
+<main class="container">
+
+  <!-- Page intro -->
+  <div class="page-intro">
+    <h2>November 2026 Campaign Timeline</h2>
+    <p>Key action items and production milestones for the November direct mail campaign. All production dates hinge on the Nov 13 campaign-sent-to-production deadline.</p>
+  </div>
+
+  <!-- Legend -->
+  <div class="legend">
+    <div class="legend-item">
+      <span class="legend-dot" style="background:var(--teal)"></span>
+      Pre-Production (Nov 4–13)
+    </div>
+    <div class="legend-item">
+      <span class="legend-dot" style="background:var(--navy)"></span>
+      Production (Nov 16–20)
+    </div>
+    <div class="legend-item">
+      <span class="legend-dot" style="background:var(--amber)"></span>
+      Delivery (Nov 21–30)
+    </div>
+  </div>
+
+  <div class="main-layout">
+
+    <!-- ── Timeline ── -->
+    <div class="timeline-card">
+      <h3>Campaign Action Items</h3>
+
+      <!-- Pre-Production -->
+      <div class="phase-block">
+        <div class="phase-header">
+          <span class="phase-badge prep">Pre-Production</span>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 4</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">IO Sent / Signed</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 4</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">Invoice Sent</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 4</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">4-Year Historical Transaction File Due</div>
+            <div class="tl-note">Required for CRM Optimization audience modeling</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 9</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">CRM Optimization Audiences Completed</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 11</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">Creative Uploaded to Postie Platform &amp; Validated</div>
+            <div class="tl-note">Additional rounds of revisions will delay timeline</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 13</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">Hard Proofs Delivered</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 13</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">Client Provides Final Creative Approval</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 13</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">Campaign Details Finalized &amp; Sent for Client Review</div>
+            <div class="tl-note">Audience, exclusions, and budget</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 13</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">Client Provides Final Campaign Approval in Platform</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 13</div>
+          <div class="tl-dot prep"></div>
+          <div class="tl-content">
+            <div class="tl-title">Confirm Invoice Payments Cleared</div>
+            <div class="tl-note">Campaign cannot move to production until payment is finalized or proof of payment submitted</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 13</div>
+          <div class="tl-dot prod"></div>
+          <div class="tl-content">
+            <div class="tl-title">Campaign Sent to Production</div>
+            <div class="tl-note warning">⚠ All production dates hinge on this deadline. Missing this date puts all delivery targets at risk.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Production -->
+      <div class="phase-block">
+        <div class="phase-header">
+          <span class="phase-badge prod">Production</span>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 16–19</div>
+          <div class="tl-dot prod"></div>
+          <div class="tl-content">
+            <div class="tl-title">Mailers Printed, Sorted, Transported</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 20</div>
+          <div class="tl-dot prod"></div>
+          <div class="tl-content">
+            <div class="tl-title">Mailers Delivered to USPS — Drop Date</div>
+            <div class="tl-note warning">⚠ Cannot hit homes before Nov 18</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Delivery -->
+      <div class="phase-block">
+        <div class="phase-header">
+          <span class="phase-badge delivery">Delivery</span>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 21–25</div>
+          <div class="tl-dot delivery"></div>
+          <div class="tl-content">
+            <div class="tl-title">USPS Delivers to Home</div>
+            <div class="tl-note">3–5 days shipping — excludes Sundays and holidays</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="tl-date">Nov 30</div>
+          <div class="tl-dot delivery"></div>
+          <div class="tl-content">
+            <div class="tl-title">Mailers 100% In-Homes</div>
+            <div class="tl-note">Includes buffer</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /timeline-card -->
+
+    <!-- ── Calendar ── -->
+    <div class="calendar-card">
+      <h3>November 2026</h3>
+
+      <div class="calendar-grid">
+        <!-- Day-of-week headers -->
+        <div class="cal-dow">Sun</div>
+        <div class="cal-dow">Mon</div>
+        <div class="cal-dow">Tue</div>
+        <div class="cal-dow">Wed</div>
+        <div class="cal-dow">Thu</div>
+        <div class="cal-dow">Fri</div>
+        <div class="cal-dow">Sat</div>
+
+        <!-- Week 1: Nov 1 = Sunday -->
+        <div class="cal-day phase-prep" data-tip="Nov 1">
+          <span class="cal-day-num">1</span>
+        </div>
+        <div class="cal-day phase-prep" data-tip="Nov 2">
+          <span class="cal-day-num">2</span>
+        </div>
+        <div class="cal-day phase-prep" data-tip="Nov 3">
+          <span class="cal-day-num">3</span>
+        </div>
+        <div class="cal-day phase-prep key-date today" data-tip="IO Sent/Signed · Invoice Sent · Historical Transaction File Due">
+          <span class="cal-day-num">4</span>
+          <span class="cal-day-dot"></span>
+        </div>
+        <div class="cal-day phase-prep" data-tip="Nov 5">
+          <span class="cal-day-num">5</span>
+        </div>
+        <div class="cal-day phase-prep" data-tip="Nov 6">
+          <span class="cal-day-num">6</span>
+        </div>
+        <div class="cal-day phase-prep" data-tip="Nov 7">
+          <span class="cal-day-num">7</span>
+        </div>
+
+        <!-- Week 2 -->
+        <div class="cal-day phase-prep" data-tip="Nov 8">
+          <span class="cal-day-num">8</span>
+        </div>
+        <div class="cal-day phase-prep key-date" data-tip="CRM Optimization Audiences Completed">
+          <span class="cal-day-num">9</span>
+          <span class="cal-day-dot"></span>
+        </div>
+        <div class="cal-day phase-prep" data-tip="Nov 10">
+          <span class="cal-day-num">10</span>
+        </div>
+        <div class="cal-day phase-prep key-date" data-tip="Creative Uploaded to Postie Platform &amp; Validated">
+          <span class="cal-day-num">11</span>
+          <span class="cal-day-dot"></span>
+        </div>
+        <div class="cal-day phase-prep" data-tip="Nov 12">
+          <span class="cal-day-num">12</span>
+        </div>
+        <div class="cal-day phase-prod key-date" data-tip="Hard Proofs · Final Approvals · Campaign Sent to Production ⚠ PRODUCTION DEADLINE">
+          <span class="cal-day-num">13</span>
+          <span class="cal-day-dot"></span>
+        </div>
+        <div class="cal-day" data-tip="Nov 14">
+          <span class="cal-day-num">14</span>
+        </div>
+
+        <!-- Week 3 -->
+        <div class="cal-day" data-tip="Nov 15">
+          <span class="cal-day-num">15</span>
+        </div>
+        <div class="cal-day phase-prod" data-tip="Printing begins">
+          <span class="cal-day-num">16</span>
+        </div>
+        <div class="cal-day phase-prod" data-tip="Printing &amp; sorting">
+          <span class="cal-day-num">17</span>
+        </div>
+        <div class="cal-day phase-prod" data-tip="Printing, sorting &amp; transport">
+          <span class="cal-day-num">18</span>
+        </div>
+        <div class="cal-day phase-prod" data-tip="Printing, sorting &amp; transport">
+          <span class="cal-day-num">19</span>
+        </div>
+        <div class="cal-day phase-prod key-date" data-tip="Mailers Delivered to USPS — Drop Date">
+          <span class="cal-day-num">20</span>
+          <span class="cal-day-dot"></span>
+        </div>
+        <div class="cal-day phase-delivery" data-tip="USPS delivery begins">
+          <span class="cal-day-num">21</span>
+        </div>
+
+        <!-- Week 4 -->
+        <div class="cal-day blocked" data-tip="Sunday — no USPS delivery">
+          <span class="cal-day-num">22</span>
+        </div>
+        <div class="cal-day phase-delivery" data-tip="USPS delivery window">
+          <span class="cal-day-num">23</span>
+        </div>
+        <div class="cal-day phase-delivery" data-tip="USPS delivery window">
+          <span class="cal-day-num">24</span>
+        </div>
+        <div class="cal-day phase-delivery" data-tip="USPS delivery window">
+          <span class="cal-day-num">25</span>
+        </div>
+        <div class="cal-day blocked" data-tip="Thanksgiving — no USPS delivery">
+          <span class="cal-day-num">26</span>
+        </div>
+        <div class="cal-day phase-delivery" data-tip="Nov 27">
+          <span class="cal-day-num">27</span>
+        </div>
+        <div class="cal-day phase-delivery" data-tip="Nov 28">
+          <span class="cal-day-num">28</span>
+        </div>
+
+        <!-- Week 5 -->
+        <div class="cal-day blocked" data-tip="Sunday — no USPS delivery">
+          <span class="cal-day-num">29</span>
+        </div>
+        <div class="cal-day phase-delivery key-date" data-tip="Mailers 100% In-Homes (includes buffer)">
+          <span class="cal-day-num">30</span>
+          <span class="cal-day-dot"></span>
+        </div>
+        <div class="cal-day empty"></div>
+        <div class="cal-day empty"></div>
+        <div class="cal-day empty"></div>
+        <div class="cal-day empty"></div>
+        <div class="cal-day empty"></div>
+      </div>
+
+      <!-- Calendar key -->
+      <div class="cal-key">
+        <div class="cal-key-item">
+          <span class="cal-key-swatch" style="background:rgba(0,197,193,0.15); border: 1px solid rgba(0,197,193,0.4);"></span>
+          Pre-Production
+        </div>
+        <div class="cal-key-item">
+          <span class="cal-key-swatch" style="background:var(--teal);"></span>
+          Key Pre-Prod Date
+        </div>
+        <div class="cal-key-item">
+          <span class="cal-key-swatch" style="background:rgba(22,61,93,0.12); border: 1px solid rgba(22,61,93,0.2);"></span>
+          Production
+        </div>
+        <div class="cal-key-item">
+          <span class="cal-key-swatch" style="background:var(--navy);"></span>
+          Key Prod Date
+        </div>
+        <div class="cal-key-item">
+          <span class="cal-key-swatch" style="background:rgba(240,184,64,0.18); border: 1px solid rgba(240,184,64,0.4);"></span>
+          Delivery Window
+        </div>
+        <div class="cal-key-item">
+          <span class="cal-key-swatch" style="background:var(--amber);"></span>
+          Key Delivery Date
+        </div>
+        <div class="cal-key-item">
+          <span class="cal-key-swatch" style="background:#2a2a2a;"></span>
+          No Delivery (Sunday / Holiday)
+        </div>
+      </div>
+
+      <!-- Note about today highlight -->
+      <div style="margin-top: 16px; padding: 12px 16px; background: var(--ice-blue); border-radius: 10px; font-size: 0.78rem; color: var(--steel); line-height: 1.55; border-left: 3px solid var(--teal);">
+        <strong style="color: var(--navy);">Tip:</strong> Hover over any date for details. Outlined dates indicate today (Nov 4). Filled dates are key milestones.
+      </div>
+    </div><!-- /calendar-card -->
+
+  </div><!-- /main-layout -->
+
+  <!-- ── Milestone summary banner ── -->
+  <div class="milestone-banner">
+    <div>
+      <div class="milestone-banner-label">Program Summary</div>
+      <div class="milestone-banner-title">November 2026 Direct Mail Campaign &nbsp;·&nbsp; Seed × Postie</div>
+    </div>
+    <div class="milestone-stats">
+      <div class="intro-stat">
+        <span class="intro-stat-value">Nov 4</span>
+        <span class="intro-stat-label">Kickoff</span>
+      </div>
+      <div class="intro-divider"></div>
+      <div class="intro-stat">
+        <span class="intro-stat-value">Nov 20</span>
+        <span class="intro-stat-label">USPS Drop</span>
+      </div>
+      <div class="intro-divider"></div>
+      <div class="intro-stat">
+        <span class="intro-stat-value">Nov 30</span>
+        <span class="intro-stat-label">100% In-Homes</span>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- ── Footer ─────────────────────────────────────────────────────────── -->
+<footer>
+  Powered by Postie API &nbsp;|&nbsp;
+  <a href="https://app.postie.com/users/sign_in" target="_blank">Login</a> &nbsp;|&nbsp;
+  Seed × Postie Direct Mail Program &nbsp;|&nbsp; November 2026
+</footer>
+
+</body>
+</html>
